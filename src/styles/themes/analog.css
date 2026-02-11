@@ -1,0 +1,111 @@
+/* ======================================
+   ReKindle — "Analog" Theme
+   Default theme: high-contrast, warm, sharp geometry
+   ====================================== */
+
+/* ---- Light Mode (default) ---- */
+:root,
+[data-theme="light"] {
+    /* Background */
+    --bg-primary: #FAF6F1;
+    --bg-surface: #FFFFFF;
+    --bg-elevated: #F5F0EA;
+    --bg-overlay: rgba(26, 26, 26, 0.6);
+
+    /* Text */
+    --text-primary: #1A1A1A;
+    --text-secondary: #6B6560;
+    --text-tertiary: #9A9590;
+    --text-inverse: #FAF6F1;
+
+    /* Accent */
+    --accent: #C45D3E;
+    --accent-hover: #A84D33;
+    --accent-subtle: rgba(196, 93, 62, 0.1);
+
+    /* Borders & Dividers */
+    --border: #D4CFC8;
+    --border-strong: #B5AFA8;
+    --divider: #E8E3DC;
+
+    /* Semantic */
+    --success: #4A8C5C;
+    --warning: #C4923E;
+    --error: #C4473E;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 3px rgba(26, 26, 26, 0.08);
+    --shadow-md: 0 4px 12px rgba(26, 26, 26, 0.1);
+    --shadow-lg: 0 8px 24px rgba(26, 26, 26, 0.12);
+
+    /* Geometry */
+    --radius: 3px;
+    --radius-md: 6px;
+    --radius-lg: 8px;
+
+    /* Spacing */
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+    --space-3xl: 64px;
+
+    /* Typography */
+    --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-reading: 'Lora', 'Georgia', 'Times New Roman', serif;
+    --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+    --text-xs: 0.75rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.125rem;
+    --text-xl: 1.25rem;
+    --text-2xl: 1.5rem;
+    --text-3xl: 2rem;
+
+    /* Reader-specific */
+    --reader-bg: #FAF6F1;
+    --reader-text: #1A1A1A;
+    --reader-font-size: 1.125rem;
+    --reader-line-height: 1.8;
+    --reader-max-width: 680px;
+
+    /* Transitions */
+    --transition-fast: 150ms ease;
+    --transition-base: 250ms ease;
+    --transition-slow: 400ms ease;
+}
+
+/* ---- Dark Mode ---- */
+[data-theme="dark"] {
+    --bg-primary: #1A1A1A;
+    --bg-surface: #262626;
+    --bg-elevated: #333333;
+    --bg-overlay: rgba(0, 0, 0, 0.7);
+
+    --text-primary: #F0ECE6;
+    --text-secondary: #9A9590;
+    --text-tertiary: #6B6560;
+    --text-inverse: #1A1A1A;
+
+    --accent: #E07A5F;
+    --accent-hover: #C96B52;
+    --accent-subtle: rgba(224, 122, 95, 0.12);
+
+    --border: #3A3A3A;
+    --border-strong: #4A4A4A;
+    --divider: #333333;
+
+    --success: #6BAF7B;
+    --warning: #E0A84D;
+    --error: #E06B63;
+
+    --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+    --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+
+    --reader-bg: #1A1A1A;
+    --reader-text: #F0ECE6;
+}
